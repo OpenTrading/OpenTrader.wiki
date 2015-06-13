@@ -1,5 +1,11 @@
 Welcome to the OpenTrader wiki!
 
+Open
+This script can be run from the command line to send commands
+to a OTMql4Pika enabled Metatrader. It will start a command loop to
+listen, send commands, based on the cmd2 REPL, or take commands from
+the standard input, or take commands ascommand-line arguments.
+
 Please file any bugs in the issues tracker: https://github.com/OpenTrading/OpenTrader/issues
 
 Use the Wiki to start topics for discussion, it's better to use the wiki for knowledge capture, and then we can pull the important pages back into the documentation in the share/doc directory. You will need to be signed into github.com to edit in the wiki.

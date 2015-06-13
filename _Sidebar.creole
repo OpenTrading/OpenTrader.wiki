@@ -1,4 +1,4 @@
-**OTCmd2**
+**OTCmd2 Manual**
 * [[DocOTCmd2]]
 * [[DocOTCmd2_subscribe]]
 * [[DocOTCmd2_publish]]
