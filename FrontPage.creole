@@ -1,0 +1,9 @@
+Welcome to the OpenTrader wiki!
+
+Please file any bugs in the issues tracker: https://github.com/OpenTrading/OpenTrader/issues
+
+Use the Wiki to start topics for discussion, it's better to use the wiki for knowledge capture, and then we can pull the important pages back into the documentation in the share/doc directory. You will need to be signed into github.com to edit in the wiki.
+
+
+Please format wiki pages as Creole.
+http://wikicreole.org/
