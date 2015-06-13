@@ -9,28 +9,28 @@ This ia a work in progress but it has quite a lot in there already:
 * send most Mql4 commands and gets the return values as Python,
 * receive bar, tick and timer notifications,
 * send and query orders to Mt4, using a
-  [[https://github.com/OpenTrading/OTMql4|better MQL4 trading library]],
+  [[better MQL4 trading library|https://github.com/OpenTrading/OTMql4]],
 * reads CSV and everything internally is pandas DataFrames or Series,
 * there's a backtester for trading recipes based on 
-  [[https://github.com/ematvey/pybacktest/|pybacktest]],
+  [[pybacktest|https://github.com/ematvey/pybacktest/]],
   using pandas with [[https://github.com/mrjbq7/ta-lib|numpy/ta-lib]],
   so it's quite fast.
 * there's simple plotting of the CSV files and results using
-  [[http://matplotlib.org|matplotlib]],
+  [[matplotlib|http://matplotlib.org]],
 * you can save recipes and backtest results as an HDF5 file, viewable by
-  [[https://github.com/uvemas/ViTables|ViTables]]
-* if you have [[http://pypi.python.org/packages/source/p/pyrabbit|pyrabbit]]
+  [[ViTables|https://github.com/uvemas/ViTables]]
+* if you have [[pyrabbit|http://pypi.python.org/packages/source/p/pyrabbit]]
   installed, you can query the AMQP server.
 * (there's an optimizer in the backtester, but it's not yet wired up.)
 
 Coming Real Soon Now(TM) is wiring up the backtester so that it should
 soon support recipes for live-trading on Metatrader from recipes and chefs.
 
-This project builds on [[[[https://github.com/OpenTrading/OTMql4AMQP/|OTMql4AMQP]],
+This project builds on [[OTMql4AMQP|https://github.com/OpenTrading/OTMql4AMQP/]],
 and requires that to be installed in your Metatrader Python as a pre-requisite.
 In your Metatrader Python, you also must have installed 
-[[https://pypi.python.org/pypi/pika/|Pika]], which must be accessible to your
-[[https://github.com/OpenTrading/OTMql4Py/|OTMql4Py]].
+[[Pika|https://pypi.python.org/pypi/pika/]], which must be accessible to your
+[[OTMql4Py|https://github.com/OpenTrading/OTMql4Py/]].
 One day we will make installers for a shrink-wrapped distribution, but
 for now, you must clone from github.com and manually install.
 
@@ -46,7 +46,7 @@ installed.
 
 **This is a work in progress - a developers' pre-release version.**
 
-The [[https://github.com/OpenTrading/OpenTrader/wiki/Home|project wiki]]
+The [[project wiki|https://github.com/OpenTrading/OpenTrader/wiki/Home]]
 should be open for editing by anyone logged into GitHub:
 **Please report any system it works or doesn't work on in the wiki:
 include the Metatrader build number, the origin of the metatrader exe,
