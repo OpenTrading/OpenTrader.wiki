@@ -3,7 +3,7 @@
 https://github.com/OpenTrading/OpenTrader/
 
 This project gives a command-line interpreter to communicate with an OpenTrading 
-[https://github.com/OpenTrading/OTMql4AMQP/](Metatrader-Python bridge enabled MetaTrader).
+[[Metatrader-Python bridge enabled MetaTrader|https://github.com/OpenTrading/OTMql4AMQP/]].
 
 This ia a work in progress but it has quite a lot in there already:
 * send most Mql4 commands and gets the return values as Python,
