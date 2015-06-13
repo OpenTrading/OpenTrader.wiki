@@ -3,16 +3,16 @@
 https://github.com/OpenTrading/OpenTrader/
 
 This project gives a command-line interpreter to communicate with an OpenTrading 
-[[https://github.com/OpenTrading/OTMql4AMQP/|Metatrader-Python bridge enabled MetaTrader]].
+[https://github.com/OpenTrading/OTMql4AMQP/|Metatrader-Python bridge enabled MetaTrader].
 
 This ia a work in progress but it has quite a lot in there already:
 * send most Mql4 commands and gets the return values as Python,
 * receive bar, tick and timer notifications,
 * send and query orders to Mt4, using a
-  [[https://github.com/OpenTrading/OTMql4|better MQL4 trading library]],
+  [https://github.com/OpenTrading/OTMql4|better MQL4 trading library],
 * reads CSV and everything internally is pandas DataFrames or Series,
 * there's a backtester for trading recipes based on 
-  [[https://github.com/ematvey/pybacktest/|pybacktest]],
+  [https://github.com/ematvey/pybacktest/|pybacktest],
   using pandas with [[https://github.com/mrjbq7/ta-lib|numpy/ta-lib]],
   so it's quite fast.
 * there's simple plotting of the CSV files and results using
