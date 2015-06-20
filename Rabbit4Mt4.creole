@@ -13,12 +13,13 @@ Another approach is to replace [[OTMql4AMQP]] in Mt4 with something like
 https://github.com/femtotrader/rabbit4mt4/
 Then OpenTrader would be speaking to Mt4 over RabbitMQ without the poll into Python.
 
-It shouldn't be hard to wire up: {{{ePyPikaPopQueue}}} in {{{OnTimer}}}
+It shouldn't be hard to wire up: {{{ePyPikaPopQueue}}} in {{{OnTimer}}} of
+[[OTPyTestPikaEA.mq4|https://github.com/OpenTrading/OTMql4AMQP/raw/master/MQL4/Experts/OTMql4/OTPyTestPikaEA.mq4]]
 pops the queue of things to do, which is just an Mt4 command as a string.
 {{{
     uRetval = ePyPikaPopQueue(uCHART_ID);
 }}}
-It just pops the queue from Python can calls {{{uOTPyPikaProcessCmd}}},
+It just pops the queue from Python, then calls {{{uOTPyPikaProcessCmd}}},
 which is a portable library command that should work in any Mt4.
 {{{
 uOutput = uOTPyPikaProcessCmd(uInput);
@@ -29,8 +30,17 @@ uInfo = zOTLibSimpleFormatRetval("retval", uCHART_ID, 0, "", uOutput);
 eReturnOnSpeaker(uCHART_ID, "retval", uInfo, uInput);
 }}}
 
-Similarly, there's not much to sending OpenTrader timer, bar and tick events:
+Similarly, there's not much to sending OpenTrader timer, bar and tick events
+from {{{OnTick}}}:
 {{{
 uMess  = zOTLibSimpleFormatTick(uType, uCHART_ID, 0, uTime, uInfo);
 eSendOnSpeaker(uCHART_ID, uType, uMess);
 }}}
+
+If [[rabbit4mt4|https://github.com/femtotrader/rabbit4mt4]] could be wired up to
+these calls, then maybe OpenTrader could talk to Mt4 with only the {{{rabbit4mt4}}}
+DLLs and header file to install in the target Mt4, which would greatly simplify
+the distribution of OpenTrader, because Python would not be required in the target Mt4.
+
+
+
