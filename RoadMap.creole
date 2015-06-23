@@ -10,13 +10,16 @@ The order should be approximately that of importance.
 
 * Elaborate the [[TestsFeatures]] to ensure coverage.
 
-* Speed up the round-trip time with OTMql4AMQP - try [[Rabbit4Mt4]].
+* Document [[Omlettes]] and make them reloadable.
 
-* Speed up the Python initial load time of [[OTCmd2|DocOTCmd2]].
+* Speed up the round-trip time with OTMql4AMQP - try
+  [[Rabbit4Mt4|https://github.com/OpenTrading/OTMql4AMQP/Rabbit4Mt4]].
   If the compiled DLL version of it works, we would greatly simplify distribution.
 
+* Speed up the Python initial load time of [[OTCmd2|DocOTCmd2]].
+
 * Extend the network communication to use ZeroMQ via
-  [[OTMql4Zmq|https://github.com/OpenTrading/OTMql4Zmq]]
+  [[OTMql4Zmq|https://github.com/OpenTrading/OTMql4Zmq]].
   If the compiled DLL version of it gets fixed, we would greatly simplify distribution.
 
 * Extend the Feed parsing to be able to read Mt HST files.
@@ -25,7 +28,7 @@ The order should be approximately that of importance.
   of the same chart that are currently in a live Mt4.
 
 * Add the ability of compare the reviews of different omletttes: see
-  [[ComparingOmeletteReviews]]
+  [[ComparingOmeletteReviews]].
 
 * Break out the metrics from the Chefs and have interchangable Reviewers.
 
