@@ -13,7 +13,7 @@ The order should be approximately that of importance.
 * Document [[Omlettes]] and make them reloadable.
 
 * Speed up the round-trip time with OTMql4AMQP - try
-  [[Rabbit4Mt4|https://github.com/OpenTrading/OTMql4AMQP/Rabbit4Mt4]].
+  [[Rabbit4Mt4|https://github.com/OpenTrading/OTMql4AMQP/wiki/Rabbit4Mt4]].
   If the compiled DLL version of it works, we would greatly simplify distribution.
 
 * Speed up the Python initial load time of [[OTCmd2|DocOTCmd2]].
