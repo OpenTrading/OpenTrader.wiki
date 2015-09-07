@@ -1,6 +1,6 @@
 == Definition
 
-Statement of the Problem
+Statement of the Problem.
 
 
 == Use Cases
@@ -9,3 +9,7 @@ Exact scenarios of how the functionality will be used by end users.
 
 
 == Features
+
+
+----
+Parent: [[UseCases]]
