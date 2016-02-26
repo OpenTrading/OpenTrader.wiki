@@ -6,6 +6,11 @@ It was written by:
 *  Scott Hansen <firecat four one five three at gmail dot com>
 *  Based on code contributed by A.M. Kuchling <amk at amk dot ca>
 
+It allows us to view tables of values nicely from a command line application
+like OpenTrader. Because it relies on {{{curses}}}, it is only available under
+Unix. There is the possibility that some Windows terminal emulators support
+curses from Python, but we have not explored that.
+
 This is the tabview from the 2015-06-14 mva branch of
 https://github.com/wavexx/tabview that handles dictionaries
 and pandas series dataframes and panels. For the discussion, see
